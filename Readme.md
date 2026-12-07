@@ -24,7 +24,7 @@ Logistic Regression was chosen as the final model because it caught more spam an
 pip install -r requirements.txt
 streamlit run app.py
 
- Live DemoTry it here: [Your Streamlit Link Here]
+ Live DemoTry it here: 'https://spam-detector-5c3pq2cpyaagghxtwp2dgv.streamlit.app/'
  
  📁 Files
  app.py : Streamlit app
